@@ -1,0 +1,25 @@
+{
+  "name": "online-code-compiler",
+  "version": "1.0.0",
+  "description": "Production-level online code compiler with React frontend and Node.js backend",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev:client": "cd client && npm start",
+    "dev:server": "cd server && node index.js",
+    "start": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "code-compiler",
+    "judge0",
+    "react",
+    "express",
+    "monaco-editor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
